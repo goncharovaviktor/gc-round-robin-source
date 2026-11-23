@@ -10,7 +10,7 @@
 // deliberately blocked so that a typo cannot silently replace the live setup.
 
 export const MANAGER_CONFIG = Object.freeze({
-  version: 17,
+  version: 18,
   pools: Object.freeze([
     {
       pool: "segment_1",
@@ -84,7 +84,7 @@ export const MANAGER_CONFIG = Object.freeze({
         { code: "s5_manager_6", name: "Менеджер 6", active: true },
         { code: "s5_manager_7", name: "Менеджер 7", active: false },
         { code: "s5_manager_8", name: "Менеджер 8", active: false },
-        { code: "s5_manager_9", name: "Менеджер 9", active: false },
+        { code: "s5_manager_9", name: "Менеджер 9", active: true },
       ],
     },
   ]),
